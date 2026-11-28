@@ -7,8 +7,8 @@ On the site: https://vovazakharov.com/music/songs/talk-about-life
 ## Files
 
 - `За жизнь_mix.flac` — the mix, unmastered: what the master was made from.
-- `talk_master.flac` — the master, as the site plays it, picked in a blind test.
-- `talk_master.master.mp3` — its 320k MP3 copy, which the site streams.
+- `Грёбаный бал - За жизнь.flac` — the master, as the site plays it, picked in a blind test.
+- `Грёбаный бал - За жизнь.mp3` — its 320k MP3 copy, which the site streams.
 - `За жизнь.flac` — Vova’s own master, made in Reaper; the blind test passed it over.
 - `mastering/` — the script that made the master: `master.py`, the `spectrum.py` it imports, and their `requirements.txt`.
 
